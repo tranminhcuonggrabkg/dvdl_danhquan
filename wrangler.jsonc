@@ -4,8 +4,8 @@
  */
 {
 	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "taxiluxury",
-	"compatibility_date": "2026-11-19",
+	"name": "dvdl_danhquan",
+	"compatibility_date": "2026-12-26",
 	"assets": {
 		// The path to the directory containing the `index.html` file to be served at `/`
 		"directory": "./public"
